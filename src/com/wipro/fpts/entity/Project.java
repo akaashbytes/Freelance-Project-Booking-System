@@ -77,9 +77,4 @@ public class Project {
 	public void addPayment(double amount) {
 	    this.amountReceived += amount;
 	}
-
-	
-
-	
-
 }
